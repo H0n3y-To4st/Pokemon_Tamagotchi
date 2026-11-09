@@ -7,8 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class PokemonController {
 
-    Pokemon pokemon;
-
     @RequestMapping("/")
     String home() {
         return "Hello World!";
